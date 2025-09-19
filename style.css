@@ -1,0 +1,18 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    max-width: 400px;
+    margin: auto;
+  }
+  
+  input, select, button {
+    margin: 10px 0;
+    padding: 10px;
+    width: 100%;
+  }
+  
+  .resultado {
+    margin-top: 20px;
+    font-weight: bold;
+  }
+  
